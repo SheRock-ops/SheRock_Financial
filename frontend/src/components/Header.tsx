@@ -17,6 +17,7 @@ import { getSession } from '../services/authService';
 // Existing PHP application URL.
 const PHP_BASE_URL = 'http://localhost/SheRock_Financial';
 
+
 /* =========================================
    HEADER COMPONENT
 ========================================= */
@@ -37,6 +38,7 @@ function Header() {
 
     // Control the responsive mobile navigation.
     const [menuOpen, setMenuOpen] = useState(false);
+
 
     /* =====================================
        RETRIEVE PHP AUTHENTICATION SESSION
@@ -86,6 +88,7 @@ function Header() {
 
     }, []);
 
+
     /* =====================================
        MOBILE NAVIGATION
     ===================================== */
@@ -95,6 +98,7 @@ function Header() {
         setMenuOpen(false);
 
     }
+
 
     /* =====================================
        ACTIVE NAVIGATION STYLING
@@ -107,6 +111,7 @@ function Header() {
         return isActive ? 'active' : '';
 
     }
+
 
     /* =====================================
        HEADER CONTENT
@@ -134,6 +139,7 @@ function Header() {
 
             </Link>
 
+
             {/* =====================================
                 MOBILE NAVIGATION BUTTON
             ===================================== */}
@@ -159,6 +165,7 @@ function Header() {
 
             </button>
 
+
             {/* =====================================
                 MAIN NAVIGATION
             ===================================== */}
@@ -180,6 +187,7 @@ function Header() {
                     Home
                 </NavLink>
 
+
                 {/* Existing PHP About Page */}
 
                 <a
@@ -189,14 +197,20 @@ function Header() {
                     About
                 </a>
 
-                {/* Existing PHP Financial Products */}
 
-                <a
-                    href={`${PHP_BASE_URL}/products.php`}
+                {/* =====================================
+                    REACT FINANCIAL PRODUCTS MARKETPLACE
+                ===================================== */}
+
+                <NavLink
+                    to="/products"
+                    end
+                    className={getNavClass}
                     onClick={closeMenu}
                 >
                     Products
-                </a>
+                </NavLink>
+
 
                 {/* Existing PHP Investment Calculator */}
 
@@ -206,6 +220,7 @@ function Header() {
                 >
                     Calculator
                 </a>
+
 
                 {/* =====================================
                     AUTHENTICATION NAVIGATION
@@ -228,6 +243,7 @@ function Header() {
                                 Dashboard
                             </NavLink>
 
+
                             {/* React Savings Goals */}
 
                             <NavLink
@@ -239,14 +255,18 @@ function Header() {
                                 Savings Goals
                             </NavLink>
 
-                            {/* Existing PHP Investments */}
+
+                            {/* React My Investments */}
 
                             <NavLink
                                 to="/investments"
+                                end
+                                className={getNavClass}
                                 onClick={closeMenu}
                             >
                                 My Investments
                             </NavLink>
+
 
                             {/* Existing PHP Education */}
 
@@ -256,6 +276,7 @@ function Header() {
                             >
                                 Education
                             </a>
+
 
                             {/* PHP Logout */}
 
@@ -285,6 +306,7 @@ function Header() {
 
                 )}
 
+
                 {/* =====================================
                     AUTHENTICATION ERROR
                 ===================================== */}
@@ -304,5 +326,10 @@ function Header() {
     );
 
 }
+
+
+/* =========================================
+   EXPORT HEADER COMPONENT
+========================================= */
 
 export default Header;

@@ -1,0 +1,1818 @@
+/* =========================================
+   SHEROCK FINANCIAL
+   Financial Products Marketplace
+   Luxury Royal Blue & Gold Edition
+   Discover. Compare. Grow.
+========================================= */
+
+
+/* =========================================
+   PAGE VARIABLES
+========================================= */
+
+.financial-products-page {
+
+    --fp-navy: #112b60;
+    --fp-royal: #1943a6;
+    --fp-blue: #2455bd;
+    --fp-gold: #d4af37;
+    --fp-gold-dark: #947419;
+    --fp-gold-light: #f0d77c;
+    --fp-background: #e9eef9;
+    --fp-white: #ffffff;
+    --fp-text: #263650;
+    --fp-muted: #64748b;
+    --fp-border: #dce3ef;
+
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    background: var(--fp-background);
+    color: var(--fp-text);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+
+}
+
+.financial-products-page *,
+.financial-products-page *::before,
+.financial-products-page *::after {
+
+    box-sizing: border-box;
+
+}
+
+.financial-products-page h1,
+.financial-products-page h2,
+.financial-products-page h3,
+.financial-products-page h4 {
+
+    font-family: 'Playfair Display', Georgia, serif;
+    color: var(--fp-navy);
+    line-height: 1.25;
+
+}
+
+.financial-products-page button,
+.financial-products-page input,
+.financial-products-page select {
+
+    font-family: inherit;
+
+}
+
+.financial-products-page button {
+
+    cursor: pointer;
+
+}
+
+.financial-products-page button,
+.financial-products-page a,
+.financial-products-page input,
+.financial-products-page select {
+
+    transition: all 0.25s ease;
+
+}
+
+.financial-products-page button:focus-visible,
+.financial-products-page a:focus-visible,
+.financial-products-page input:focus-visible,
+.financial-products-page select:focus-visible,
+.financial-products-table-wrapper:focus-visible {
+
+    outline: 3px solid var(--fp-blue);
+    outline-offset: 4px;
+
+}
+
+
+/* =========================================
+   SHARED CONTENT CONTAINER
+========================================= */
+
+.financial-products-container {
+
+    width: 92%;
+    max-width: 1450px;
+    margin: 0 auto;
+
+}
+
+
+/* =========================================
+   FINANCIAL PRODUCTS HERO
+========================================= */
+
+.financial-products-hero {
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: grid;
+    place-items: center;
+
+    min-height: 490px;
+    padding: 100px 24px;
+
+    background: linear-gradient(
+        125deg,
+        #102651 0%,
+        #173b87 55%,
+        #2455bd 100%
+    );
+
+    border-bottom: 4px solid var(--fp-gold);
+    text-align: center;
+
+}
+
+
+/* =========================================
+   HERO DECORATIVE ELEMENTS
+========================================= */
+
+.financial-products-hero::before {
+
+    content: '';
+
+    position: absolute;
+    z-index: -1;
+
+    width: 650px;
+    height: 650px;
+
+    top: -320px;
+    right: -180px;
+
+    border: 65px solid rgba(255, 255, 255, 0.035);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 65px rgba(255, 255, 255, 0.025),
+        0 0 0 130px rgba(255, 255, 255, 0.015);
+
+    pointer-events: none;
+
+}
+
+.financial-products-hero::after {
+
+    content: '';
+
+    position: absolute;
+    z-index: -1;
+
+    width: 420px;
+    height: 420px;
+
+    bottom: -300px;
+    left: -150px;
+
+    border: 45px solid rgba(212, 175, 55, 0.08);
+    border-radius: 50%;
+
+    pointer-events: none;
+
+}
+
+
+/* =========================================
+   HERO CONTENT
+========================================= */
+
+.financial-products-hero-content {
+
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+
+}
+
+.financial-products-eyebrow {
+
+    margin: 0 0 20px;
+
+    color: var(--fp-gold-dark);
+
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+
+}
+
+.financial-products-hero .financial-products-eyebrow {
+
+    color: var(--fp-gold-light);
+
+}
+
+.financial-products-hero h1 {
+
+    margin: 0 0 28px;
+
+    color: var(--fp-white);
+
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    font-weight: 700;
+
+    text-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+
+}
+
+.financial-products-hero-description {
+
+    width: 100%;
+    max-width: 850px;
+
+    margin: 0 auto 35px;
+
+    color: #edf2ff;
+
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    line-height: 1.9;
+    text-align: center;
+
+}
+
+
+/* =========================================
+   HERO CALL TO ACTION
+========================================= */
+
+.financial-products-hero-button {
+
+    display: inline-block;
+
+    padding: 16px 32px;
+
+    background: linear-gradient(
+        135deg,
+        #c49c24,
+        #efd477
+    );
+
+    color: var(--fp-navy);
+
+    border: 1px solid var(--fp-gold);
+    border-radius: 8px;
+
+    font-weight: 800;
+    text-decoration: none;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+}
+
+.financial-products-hero-button:hover {
+
+    transform: translateY(-3px);
+
+    background: linear-gradient(
+        135deg,
+        #efd477,
+        #d4af37
+    );
+
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+
+}
+
+
+/* =========================================
+   SHARED SECTION HEADINGS
+========================================= */
+
+.financial-products-section-heading {
+
+    max-width: 900px;
+    margin: 0 auto 50px;
+
+    text-align: center;
+
+}
+
+.financial-products-section-heading h2 {
+
+    margin: 0 0 18px;
+
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 700;
+
+}
+
+.financial-products-section-heading > p:last-child {
+
+    max-width: 750px;
+    margin: 0 auto;
+
+    color: var(--fp-muted);
+
+    font-size: 1.05rem;
+    line-height: 1.8;
+
+}
+
+
+/* =========================================
+   FINANCIAL MARKET OVERVIEW
+========================================= */
+
+.financial-products-overview {
+
+    padding: 85px 0 65px;
+
+}
+
+.financial-products-summary-grid {
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 25px;
+
+}
+
+
+/* =========================================
+   PRODUCT SUMMARY CARDS
+========================================= */
+
+.financial-products-summary-card {
+
+    min-width: 0;
+
+    padding: 32px 20px;
+
+    background: var(--fp-white);
+
+    border: 1px solid var(--fp-border);
+    border-top: 4px solid var(--fp-gold);
+    border-radius: 16px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 35px rgba(17, 43, 96, 0.07);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+.financial-products-summary-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 20px 40px rgba(17, 43, 96, 0.12);
+
+}
+
+.financial-products-summary-card h3 {
+
+    margin: 0 0 20px;
+
+    font-size: 1.2rem;
+
+}
+
+.financial-products-summary-card > strong {
+
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: var(--fp-gold-dark);
+
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(1.9rem, 3vw, 2.8rem);
+    font-weight: 700;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+.financial-products-summary-card p {
+
+    margin: 0;
+
+    color: var(--fp-muted);
+
+    font-size: 0.9rem;
+
+}
+
+
+/* =========================================
+   FINANCIAL PRODUCTS MARKETPLACE
+========================================= */
+
+.financial-products-marketplace {
+
+    padding: 65px 0 90px;
+
+    scroll-margin-top: 30px;
+
+}
+
+
+/* =========================================
+   SEARCH AND SORT TOOLBAR
+========================================= */
+
+.financial-products-toolbar {
+
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto;
+
+    align-items: end;
+
+    gap: 22px;
+
+    margin-bottom: 30px;
+    padding: 28px;
+
+    background: var(--fp-white);
+
+    border: 1px solid var(--fp-border);
+    border-radius: 14px;
+
+    box-shadow: 0 10px 30px rgba(17, 43, 96, 0.05);
+
+}
+
+.financial-products-field {
+
+    display: grid;
+
+    gap: 9px;
+
+    min-width: 0;
+
+}
+
+.financial-products-field label {
+
+    color: var(--fp-navy);
+
+    font-size: 0.9rem;
+    font-weight: 800;
+
+}
+
+.financial-products-field input,
+.financial-products-field select {
+
+    width: 100%;
+    min-width: 0;
+    min-height: 52px;
+
+    padding: 13px 16px;
+
+    background: #f8faff;
+    color: var(--fp-navy);
+
+    border: 1px solid var(--fp-border);
+    border-radius: 8px;
+
+    font-size: 0.95rem;
+
+}
+
+.financial-products-field input::placeholder {
+
+    color: #7b8799;
+
+}
+
+.financial-products-field input:focus,
+.financial-products-field select:focus {
+
+    background: var(--fp-white);
+
+    border-color: var(--fp-blue);
+
+    box-shadow: 0 0 0 4px rgba(36, 85, 189, 0.08);
+
+}
+
+
+/* =========================================
+   CLEAR FILTERS BUTTON
+========================================= */
+
+.financial-products-clear-button {
+
+    min-height: 50px;
+
+    padding: 13px 22px;
+
+    background: #edf2fc;
+    color: var(--fp-navy);
+
+    border: 1px solid var(--fp-border);
+    border-radius: 8px;
+
+    font-size: 0.9rem;
+    font-weight: 800;
+
+}
+
+.financial-products-clear-button:hover {
+
+    background: var(--fp-navy);
+    color: var(--fp-white);
+
+    border-color: var(--fp-navy);
+
+}
+
+
+/* =========================================
+   PRODUCT CATEGORY FILTERS
+========================================= */
+
+.financial-products-category-bar {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 28px;
+
+}
+
+.financial-products-filter {
+
+    padding: 12px 25px;
+
+    background: var(--fp-white);
+    color: var(--fp-navy);
+
+    border: 1px solid var(--fp-border);
+    border-radius: 50px;
+
+    font-size: 0.9rem;
+    font-weight: 800;
+
+}
+
+.financial-products-filter:hover {
+
+    background: #f2f5fc;
+
+    border-color: var(--fp-gold);
+
+}
+
+.financial-products-filter.active {
+
+    background: var(--fp-navy);
+    color: var(--fp-white);
+
+    border-color: var(--fp-navy);
+
+    box-shadow: 0 6px 15px rgba(17, 43, 96, 0.15);
+
+}
+
+.financial-products-results-count {
+
+    margin-left: auto;
+
+    color: var(--fp-muted);
+
+    font-size: 0.9rem;
+    font-weight: 700;
+
+}
+
+
+/* =========================================
+   COMPARISON SELECTION BAR
+========================================= */
+
+.financial-products-selection-bar {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 30px;
+    padding: 18px 24px;
+
+    background: linear-gradient(
+        135deg,
+        #fffdf5,
+        #f9f2dc
+    );
+
+    border: 1px solid #e8d8a3;
+    border-left: 5px solid var(--fp-gold);
+    border-radius: 10px;
+
+}
+
+.financial-products-selection-bar p {
+
+    margin: 0;
+
+    color: var(--fp-navy);
+
+    font-size: 0.95rem;
+
+}
+
+.financial-products-selection-bar strong {
+
+    color: var(--fp-gold-dark);
+
+}
+
+.financial-products-selection-bar a {
+
+    color: var(--fp-navy);
+
+    font-size: 0.9rem;
+    font-weight: 800;
+    text-decoration: none;
+
+}
+
+.financial-products-selection-bar a:hover {
+
+    color: var(--fp-gold-dark);
+
+    text-decoration: underline;
+
+}
+
+
+/* =========================================
+   COMPARISON LIMIT MESSAGE
+========================================= */
+
+.financial-products-comparison-message {
+
+    margin: 0 0 25px;
+    padding: 15px 20px;
+
+    background: #fff7e6;
+    color: #85530d;
+
+    border: 1px solid #f0d5a0;
+    border-left: 4px solid #d4a017;
+    border-radius: 8px;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================
+   FINANCIAL PRODUCT GRID
+========================================= */
+
+.financial-products-grid {
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
+
+}
+
+
+/* =========================================
+   FINANCIAL PRODUCT CARD
+========================================= */
+
+.financial-product-card {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    padding: 36px;
+
+    background: var(--fp-white);
+
+    border: 1px solid var(--fp-border);
+    border-top: 4px solid var(--fp-gold);
+    border-radius: 18px;
+
+    box-shadow: 0 15px 35px rgba(17, 43, 96, 0.08);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+
+}
+
+.financial-product-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 22px 45px rgba(17, 43, 96, 0.13);
+
+}
+
+.financial-product-card.selected {
+
+    border-color: var(--fp-gold);
+
+    box-shadow:
+        0 0 0 2px rgba(212, 175, 55, 0.22),
+        0 18px 40px rgba(17, 43, 96, 0.1);
+
+}
+
+
+/* =========================================
+   PRODUCT CARD HEADER
+========================================= */
+
+.financial-product-card-header {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 18px;
+
+}
+
+.financial-product-category {
+
+    color: var(--fp-gold-dark);
+
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+}
+
+.financial-product-term-badge {
+
+    padding: 8px 15px;
+
+    background: #e8effd;
+    color: #1943a6;
+
+    border-radius: 50px;
+
+    font-size: 0.75rem;
+    font-weight: 800;
+
+}
+
+.financial-product-card h3 {
+
+    margin: 0 0 25px;
+
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+
+}
+
+
+/* =========================================
+   PRODUCT INTEREST RATE
+========================================= */
+
+.financial-product-rate {
+
+    display: grid;
+
+    gap: 4px;
+
+    margin-bottom: 25px;
+    padding: 22px 25px;
+
+    background: linear-gradient(
+        135deg,
+        #fffdf5,
+        #f8f0d7
+    );
+
+    border: 1px solid #e8d8a3;
+    border-radius: 12px;
+
+}
+
+.financial-product-rate strong {
+
+    color: var(--fp-gold-dark);
+
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(2.5rem, 5vw, 3.6rem);
+    font-weight: 700;
+    line-height: 1.2;
+
+    font-variant-numeric: tabular-nums;
+
+}
+
+.financial-product-rate span {
+
+    color: #76652e;
+
+    font-size: 0.85rem;
+    font-weight: 700;
+
+}
+
+
+/* =========================================
+   PRODUCT DESCRIPTION
+========================================= */
+
+.financial-product-description {
+
+    margin: 0 0 25px;
+
+    color: var(--fp-muted);
+
+    font-size: 1rem;
+    line-height: 1.8;
+
+}
+
+
+/* =========================================
+   PRODUCT FINANCIAL DETAILS
+========================================= */
+
+.financial-product-details {
+
+    display: grid;
+
+    gap: 0;
+
+    margin-bottom: 28px;
+
+    border-top: 1px solid var(--fp-border);
+
+}
+
+.financial-product-details > div {
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 17px 0;
+
+    border-bottom: 1px solid var(--fp-border);
+
+}
+
+.financial-product-details span {
+
+    color: var(--fp-muted);
+
+    font-size: 0.9rem;
+
+}
+
+.financial-product-details strong {
+
+    color: var(--fp-navy);
+
+    font-size: 0.95rem;
+    font-weight: 800;
+    text-align: right;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* =========================================
+   PRODUCT COMPARISON BUTTON
+========================================= */
+
+.financial-product-compare-button {
+
+    width: 100%;
+    min-height: 54px;
+
+    margin-top: auto;
+    padding: 15px 20px;
+
+    background: linear-gradient(
+        135deg,
+        var(--fp-navy),
+        #1b438e
+    );
+
+    color: var(--fp-white);
+
+    border: 1px solid var(--fp-navy);
+    border-radius: 8px;
+
+    font-size: 0.95rem;
+    font-weight: 800;
+
+}
+
+.financial-product-compare-button:hover {
+
+    background: var(--fp-royal);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 8px 20px rgba(17, 43, 96, 0.2);
+
+}
+
+.financial-product-compare-button.selected {
+
+    background: linear-gradient(
+        135deg,
+        #c9a227,
+        #efd477
+    );
+
+    color: var(--fp-navy);
+
+    border-color: var(--fp-gold);
+
+}
+
+
+/* =========================================
+   EMPTY PRODUCT STATE
+========================================= */
+
+.financial-products-empty {
+
+    padding: 65px 25px;
+
+    background: var(--fp-white);
+
+    border: 1px dashed #c6d0e1;
+    border-radius: 16px;
+
+    text-align: center;
+
+}
+
+.financial-products-empty h3 {
+
+    margin: 0 0 15px;
+
+    font-size: 1.8rem;
+
+}
+
+.financial-products-empty p {
+
+    margin: 0 0 25px;
+
+    color: var(--fp-muted);
+
+}
+
+.financial-products-empty button {
+
+    padding: 13px 25px;
+
+    background: var(--fp-navy);
+    color: var(--fp-white);
+
+    border: none;
+    border-radius: 8px;
+
+    font-weight: 800;
+
+}
+
+.financial-products-empty button:hover {
+
+    background: var(--fp-royal);
+
+}
+
+
+/* =========================================
+   PRODUCT COMPARISON SECTION
+========================================= */
+
+.financial-products-comparison {
+
+    padding: 85px 0;
+
+    background: linear-gradient(
+        180deg,
+        #dfe7f7,
+        #edf2fc
+    );
+
+    border-top: 1px solid #d5deee;
+
+    scroll-margin-top: 30px;
+
+}
+
+
+/* =========================================
+   COMPARISON PANEL
+========================================= */
+
+.financial-products-comparison-panel {
+
+    min-width: 0;
+
+    padding: 32px;
+
+    background: var(--fp-white);
+
+    border: 1px solid var(--fp-border);
+    border-top: 4px solid var(--fp-gold);
+    border-radius: 18px;
+
+    box-shadow: 0 15px 35px rgba(17, 43, 96, 0.08);
+
+}
+
+.financial-products-comparison-header {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 20px;
+
+}
+
+.financial-products-comparison-header h3 {
+
+    margin: 0;
+
+    font-size: 1.8rem;
+
+}
+
+.financial-products-swipe-hint {
+
+    display: none;
+
+    margin: 0 0 15px;
+
+    color: var(--fp-muted);
+
+    font-size: 0.8rem;
+
+}
+
+
+/* =========================================
+   COMPARISON TABLE WRAPPER
+========================================= */
+
+.financial-products-table-wrapper {
+
+    width: 100%;
+
+    overflow-x: auto;
+
+    border: 1px solid var(--fp-border);
+    border-radius: 10px;
+
+    scrollbar-color: var(--fp-gold) #edf2fc;
+    scrollbar-width: thin;
+
+}
+
+
+/* =========================================
+   SIDE-BY-SIDE COMPARISON TABLE
+========================================= */
+
+.financial-products-table {
+
+    width: 100%;
+    min-width: 650px;
+
+    border-collapse: collapse;
+    border-spacing: 0;
+
+    text-align: left;
+
+}
+
+.financial-products-table thead {
+
+    background: linear-gradient(
+        135deg,
+        var(--fp-navy),
+        var(--fp-royal)
+    );
+
+}
+
+.financial-products-table thead th {
+
+    min-width: 180px;
+
+    padding: 24px 20px;
+
+    color: var(--fp-white);
+
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+
+    vertical-align: top;
+
+}
+
+.financial-products-table thead th span {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: var(--fp-gold-light);
+
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+}
+
+.financial-products-table thead th h4 {
+
+    margin: 0;
+
+    color: var(--fp-white);
+
+    font-size: 1.15rem;
+
+}
+
+
+/* =========================================
+   COMPARISON TABLE BODY
+========================================= */
+
+.financial-products-table tbody th,
+.financial-products-table tbody td {
+
+    padding: 20px;
+
+    border-bottom: 1px solid var(--fp-border);
+    border-right: 1px solid var(--fp-border);
+
+    font-size: 0.9rem;
+
+    vertical-align: middle;
+
+}
+
+.financial-products-table tbody th {
+
+    min-width: 180px;
+
+    background: #f0f4fc;
+    color: var(--fp-navy);
+
+    font-weight: 800;
+
+}
+
+.financial-products-table tbody td {
+
+    background: var(--fp-white);
+    color: var(--fp-text);
+
+    overflow-wrap: anywhere;
+
+}
+
+.financial-products-table tbody tr:nth-child(even) td {
+
+    background: #f8faff;
+
+}
+
+.financial-products-table tbody tr:last-child th,
+.financial-products-table tbody tr:last-child td {
+
+    border-bottom: none;
+
+}
+
+.financial-products-table th:last-child,
+.financial-products-table td:last-child {
+
+    border-right: none;
+
+}
+
+
+/* =========================================
+   COMPARISON INTEREST RATE
+========================================= */
+
+.financial-products-table .financial-products-table-rate {
+
+    color: var(--fp-gold-dark);
+
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+
+}
+
+
+/* =========================================
+   REMOVE COMPARISON BUTTON
+========================================= */
+
+.financial-products-remove-button {
+
+    padding: 10px 15px;
+
+    background: #fff1f1;
+    color: #a82121;
+
+    border: 1px solid #f3d2d2;
+    border-radius: 7px;
+
+    font-size: 0.8rem;
+    font-weight: 800;
+
+}
+
+.financial-products-remove-button:hover {
+
+    background: #b42318;
+    color: var(--fp-white);
+
+    border-color: #b42318;
+
+}
+
+
+/* =========================================
+   EMPTY COMPARISON STATE
+========================================= */
+
+.financial-products-comparison-empty {
+
+    padding: 65px 25px;
+
+    background: var(--fp-white);
+
+    border: 1px dashed #c5d0e2;
+    border-radius: 18px;
+
+    text-align: center;
+
+}
+
+.financial-products-comparison-empty h3 {
+
+    margin: 0 0 15px;
+
+    font-size: 1.8rem;
+
+}
+
+.financial-products-comparison-empty p {
+
+    max-width: 650px;
+
+    margin: 0 auto 25px;
+
+    color: var(--fp-muted);
+
+}
+
+.financial-products-comparison-empty a {
+
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    background: linear-gradient(
+        135deg,
+        #c9a227,
+        #efd477
+    );
+
+    color: var(--fp-navy);
+
+    border-radius: 8px;
+
+    font-weight: 800;
+    text-decoration: none;
+
+}
+
+.financial-products-comparison-empty a:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(17, 43, 96, 0.1);
+
+}
+
+
+/* =========================================
+   FINANCIAL EDUCATION DISCLAIMER
+========================================= */
+
+.financial-products-disclaimer {
+
+    padding: 55px 0 65px;
+
+    background: #e9eef9;
+
+    border-top: 1px solid var(--fp-border);
+
+    text-align: center;
+
+}
+
+.financial-products-disclaimer h3 {
+
+    margin: 0 0 20px;
+
+    color: var(--fp-navy);
+
+    font-size: 1.4rem;
+
+}
+
+.financial-products-disclaimer p {
+
+    max-width: 1000px;
+
+    margin: 0 auto 15px;
+
+    color: var(--fp-muted);
+
+    font-size: 0.85rem;
+    line-height: 1.9;
+
+}
+
+.financial-products-disclaimer p:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+/* =========================================
+   LOADING STATE
+========================================= */
+
+.financial-products-loading {
+
+    display: grid;
+    justify-items: center;
+
+    gap: 18px;
+
+    min-height: 350px;
+
+    padding: 85px 25px;
+
+    text-align: center;
+
+}
+
+.financial-products-loading h2 {
+
+    margin: 0;
+
+    font-size: 1.8rem;
+
+}
+
+.financial-products-loading p {
+
+    margin: 0;
+
+    color: var(--fp-muted);
+
+}
+
+
+/* =========================================
+   LOADING SPINNER
+========================================= */
+
+.financial-products-spinner {
+
+    width: 55px;
+    height: 55px;
+
+    border: 5px solid #d8e1f2;
+    border-top-color: var(--fp-gold);
+    border-radius: 50%;
+
+    animation: financialProductsSpin 0.85s linear infinite;
+
+}
+
+@keyframes financialProductsSpin {
+
+    from {
+
+        transform: rotate(0deg);
+
+    }
+
+    to {
+
+        transform: rotate(360deg);
+
+    }
+
+}
+
+
+/* =========================================
+   ERROR STATE
+========================================= */
+
+.financial-products-error {
+
+    width: 90%;
+    max-width: 850px;
+
+    margin: 65px auto;
+    padding: 45px 25px;
+
+    background: #fff5f5;
+
+    border: 1px solid #f0c5c5;
+    border-left: 5px solid #b42318;
+    border-radius: 14px;
+
+    text-align: center;
+
+}
+
+.financial-products-error h2 {
+
+    margin: 0 0 15px;
+
+    color: #9f2020;
+
+}
+
+.financial-products-error p {
+
+    margin: 0 0 25px;
+
+    color: #9f2020;
+
+}
+
+.financial-products-error button {
+
+    padding: 13px 25px;
+
+    background: var(--fp-navy);
+    color: var(--fp-white);
+
+    border: none;
+    border-radius: 8px;
+
+    font-weight: 800;
+
+}
+
+.financial-products-error button:hover {
+
+    background: var(--fp-royal);
+
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   TABLETS AND SMALL DESKTOPS
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .financial-products-summary-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .financial-products-toolbar {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+    .financial-products-toolbar > button {
+
+        grid-column: 1 / -1;
+
+    }
+
+    .financial-product-card {
+
+        padding: 28px;
+
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   TABLETS
+========================================= */
+
+@media (max-width: 800px) {
+
+    .financial-products-hero {
+
+        min-height: 420px;
+
+        padding: 75px 25px;
+
+    }
+
+    .financial-products-overview,
+    .financial-products-marketplace,
+    .financial-products-comparison {
+
+        padding: 55px 0;
+
+    }
+
+    .financial-products-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: 24px;
+
+    }
+
+    .financial-products-results-count {
+
+        width: 100%;
+
+        margin-left: 0;
+        padding-top: 5px;
+
+    }
+
+    .financial-products-comparison-panel {
+
+        padding: 22px;
+
+    }
+
+    .financial-products-swipe-hint {
+
+        display: block;
+
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   MOBILE DEVICES
+========================================= */
+
+@media (max-width: 550px) {
+
+    .financial-products-container {
+
+        width: 92%;
+
+    }
+
+    .financial-products-hero {
+
+        min-height: 380px;
+
+        padding: 60px 20px;
+
+    }
+
+    .financial-products-hero h1 {
+
+        font-size: 2.6rem;
+
+    }
+
+    .financial-products-eyebrow {
+
+        font-size: 0.7rem;
+        letter-spacing: 2px;
+
+    }
+
+    .financial-products-section-heading {
+
+        margin-bottom: 32px;
+
+    }
+
+    .financial-products-section-heading h2 {
+
+        font-size: 2rem;
+
+    }
+
+    .financial-products-summary-grid {
+
+        gap: 14px;
+
+    }
+
+    .financial-products-summary-card {
+
+        padding: 24px 12px;
+
+    }
+
+    .financial-products-summary-card h3 {
+
+        font-size: 1rem;
+
+    }
+
+    .financial-products-summary-card > strong {
+
+        font-size: 1.8rem;
+
+    }
+
+    .financial-products-summary-card p {
+
+        font-size: 0.75rem;
+
+    }
+
+    .financial-products-toolbar {
+
+        grid-template-columns: 1fr;
+
+        gap: 18px;
+
+        padding: 20px;
+
+    }
+
+    .financial-products-category-bar {
+
+        gap: 8px;
+
+    }
+
+    .financial-products-filter {
+
+        padding: 10px 17px;
+
+        font-size: 0.8rem;
+
+    }
+
+    .financial-products-selection-bar {
+
+        padding: 16px;
+
+    }
+
+    .financial-product-card {
+
+        padding: 24px;
+
+    }
+
+    .financial-product-card h3 {
+
+        font-size: 1.6rem;
+
+    }
+
+    .financial-product-rate {
+
+        padding: 20px;
+
+    }
+
+    .financial-product-details > div {
+
+        gap: 10px;
+
+    }
+
+    .financial-product-details span,
+    .financial-product-details strong {
+
+        font-size: 0.8rem;
+
+    }
+
+    .financial-products-comparison-panel {
+
+        padding: 15px;
+
+    }
+
+    .financial-products-comparison-header h3 {
+
+        font-size: 1.4rem;
+
+    }
+
+    .financial-products-comparison-header button {
+
+        width: 100%;
+
+    }
+
+    .financial-products-empty,
+    .financial-products-comparison-empty {
+
+        padding: 40px 20px;
+
+    }
+
+    .financial-products-disclaimer {
+
+        padding: 40px 0;
+
+    }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+   REDUCED MOTION PREFERENCE
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .financial-products-page *,
+    .financial-products-page *::before,
+    .financial-products-page *::after {
+
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+
+    }
+
+    .financial-products-page button:hover,
+    .financial-products-page a:hover,
+    .financial-product-card:hover,
+    .financial-products-summary-card:hover {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* =========================================
+   END OF FINANCIAL PRODUCTS STYLESHEET
+   SHEROCK FINANCIAL
+   Save Smarter. Grow Stronger.
+========================================= */

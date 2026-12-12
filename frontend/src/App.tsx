@@ -21,9 +21,11 @@ import Home from './pages/Home';
 import Dashboard from './pages/Dashboard';
 import SavingsGoals from './pages/SavingsGoals';
 import Investments from './pages/Investments';
+import Products from './pages/Products';
 
 // Import application styles.
 import './App.css';
+
 
 /* =========================================
    MAIN APPLICATION
@@ -37,8 +39,12 @@ function App() {
 
             <div className="app">
 
-                {/* Shared Navigation Header */}
+                {/* =====================================
+                    SHARED NAVIGATION HEADER
+                ===================================== */}
+
                 <Header />
+
 
                 {/* =====================================
                     APPLICATION ROUTES
@@ -50,6 +56,12 @@ function App() {
                     <Route
                         path="/"
                         element={<Home />}
+                    />
+
+                    {/* Financial Products Marketplace */}
+                    <Route
+                        path="/products"
+                        element={<Products />}
                     />
 
                     {/* Financial Dashboard */}
@@ -70,7 +82,10 @@ function App() {
                         element={<Investments />}
                     />
 
-                    {/* Fallback Route */}
+                    {/* =====================================
+                        FALLBACK ROUTE
+                    ===================================== */}
+
                     <Route
                         path="*"
                         element={<Navigate to="/" replace />}
@@ -78,7 +93,11 @@ function App() {
 
                 </Routes>
 
-                {/* Shared Footer */}
+
+                {/* =====================================
+                    SHARED FOOTER
+                ===================================== */}
+
                 <Footer />
 
             </div>
@@ -88,5 +107,10 @@ function App() {
     );
 
 }
+
+
+/* =========================================
+   EXPORT MAIN APPLICATION
+========================================= */
 
 export default App;
