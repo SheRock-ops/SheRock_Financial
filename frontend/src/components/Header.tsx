@@ -241,12 +241,12 @@ function Header() {
 
                             {/* Existing PHP Investments */}
 
-                            <a
-                                href={`${PHP_BASE_URL}/investments.php`}
+                            <NavLink
+                                to="/investments"
                                 onClick={closeMenu}
                             >
                                 My Investments
-                            </a>
+                            </NavLink>
 
                             {/* Existing PHP Education */}
 

@@ -5,7 +5,12 @@
 ========================================= */
 
 // Import React Router components.
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import {
+    BrowserRouter,
+    Routes,
+    Route,
+    Navigate
+} from 'react-router-dom';
 
 // Import shared components.
 import Header from './components/Header';
@@ -15,6 +20,7 @@ import Footer from './components/Footer';
 import Home from './pages/Home';
 import Dashboard from './pages/Dashboard';
 import SavingsGoals from './pages/SavingsGoals';
+import Investments from './pages/Investments';
 
 // Import application styles.
 import './App.css';
@@ -29,14 +35,9 @@ function App() {
 
         <BrowserRouter>
 
-            {/* Main Application Layout */}
-
             <div className="app">
 
-                {/* =====================================
-                    SHARED NAVIGATION HEADER
-                ===================================== */}
-
+                {/* Shared Navigation Header */}
                 <Header />
 
                 {/* =====================================
@@ -63,6 +64,12 @@ function App() {
                         element={<SavingsGoals />}
                     />
 
+                    {/* My Investments */}
+                    <Route
+                        path="/investments"
+                        element={<Investments />}
+                    />
+
                     {/* Fallback Route */}
                     <Route
                         path="*"
@@ -71,10 +78,7 @@ function App() {
 
                 </Routes>
 
-                {/* =====================================
-                    SHARED FOOTER
-                ===================================== */}
-
+                {/* Shared Footer */}
                 <Footer />
 
             </div>
