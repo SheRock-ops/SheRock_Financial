@@ -1,0 +1,14 @@
+/* =========================================
+   SHEROCK FINANCIAL 2.0
+   Global React Styles
+   Royal Blue & Gold Theme
+========================================= */
+
+/* Import the original SheRock Financial stylesheet. */
+@import './styles/sherock.css';
+
+/* React application root. */
+#root {
+    width: 100%;
+    min-height: 100vh;
+}

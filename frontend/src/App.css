@@ -1,0 +1,73 @@
+/* =========================================
+   SHEROCK FINANCIAL 2.0
+   React Application Layout
+   Luxury Royal Blue & Gold Design
+========================================= */
+
+/* =========================================
+   APPLICATION FOUNDATION
+========================================= */
+
+.app {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.app main {
+    flex: 1;
+}
+
+/* =========================================
+   ACTIVE REACT NAVIGATION
+========================================= */
+
+.site-nav a.active,
+.site-nav a[aria-current="page"] {
+    color: #d4af37;
+    font-weight: 700;
+}
+
+/* =========================================
+   NAVIGATION HOVER EFFECT
+========================================= */
+
+.site-nav a {
+    transition: color 0.3s ease;
+}
+
+.site-nav a:hover {
+    color: #d4af37;
+}
+
+/* =========================================
+   LOGIN & LOGOUT BUTTONS
+========================================= */
+
+.site-nav a.nav-action,
+.site-nav a.nav-action:hover {
+    color: #102d68;
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.site-nav a:focus-visible {
+    outline: 2px solid #d4af37;
+    outline-offset: 5px;
+    border-radius: 4px;
+}
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .site-nav a {
+        transition: none;
+    }
+
+}
